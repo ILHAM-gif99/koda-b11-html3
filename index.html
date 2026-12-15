@@ -5,34 +5,49 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
     <form>
-        <div>
+        <div class="utama">
+            <h1>Form Survey Perokok</h1>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Asperiores fugit eligendi accusamus
+                voluptate
+            </p>
+        </div>
+        <div class="name">
             <div><label for="name">Siapa nama anda?</label></div>
             <input type="text" id="name" name="name">
         </div>
-        <div>
+        <div class="umur">
             <div><label for="age">Berapa umur anda?</label></div>
             <input type="number" id="age" name="age">
         </div>
-        <div>
-            <div><label>Apa jenis kelamin anda?</label></div>
-            <input type="radio" id="laki_laki" name="jenis_kelamin">
-            <label for="laki_laki">Laki-laki</label>
-            <input type="radio" id="perempuan" name="jenis_kelamin">
-            <label for="perempuan">Perempuan</label>
+        <div class="jenis_kelamin">
+            <div class="jk"><label>Apa jenis kelamin anda?</label></div>
+            <div class="lk">
+                <input type="radio" id="laki_laki" name="jenis_kelamin">
+                <label for="laki_laki">Laki-laki</label>
+            </div>
+            <div class="pr">
+                <input type="radio" id="perempuan" name="jenis_kelamin">
+                <label for="perempuan">Perempuan</label>
+            </div>
         </div>
-        <div>
-            <div><label>Apakah anda perokok?</label></div>
-            <input type="radio" id="ya" name="rokok" value="ya">
-            <label for="ya">Ya</label>
-            <input type="radio" id="tidak" name="rokok" value="tidak">
-            <label for="tidak">Tidak</label>
+        <div class="rokok">
+            <div class="rk"><label>Apakah anda perokok?</label></div>
+            <div class="ya">
+                <input type="radio" id="ya" name="rokok" value="ya">
+                <label for="ya">Ya</label>
+            </div>
+            <div class="tidak">
+                <input type="radio" id="tidak" name="rokok" value="tidak">
+                <label for="tidak">Tidak</label>
+            </div>
         </div>
-        <div>
-            <div><label>Jika anda perokok, rokok apa yang anda pernah coba?</label></div>
+        <div class="rkk">
+            <div class="rkq"><label>Jika anda perokok, rokok apa yang anda pernah coba?</label></div>
             <div>
                 <input type="checkbox" id="ggl" name="perokok" value="ggl">
                 <label for="ggl">Gudang Garam Filter</label>
