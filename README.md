@@ -1,9 +1,9 @@
 # Form
 
 ![form](ss-form.jpeg)
-![form](ss-data.jpeg)
+![form](ss-result.jpeg)
 
-Make form using html and css:
+Make form using html, css, and dom:
 
 ```html
 <form>, <label>, <input>

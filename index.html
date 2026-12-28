@@ -9,7 +9,7 @@
 </head>
 
 <body>
-    <form>
+    <form id="form">
         <div class="utama">
             <h1>Form Survey Perokok</h1>
             <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Asperiores fugit eligendi accusamus
@@ -27,11 +27,11 @@
         <div class="jenis_kelamin">
             <div class="jk"><label>Apa jenis kelamin anda?</label></div>
             <div class="lk">
-                <input type="radio" id="laki_laki" name="jenis_kelamin">
+                <input type="radio" id="laki_laki" name="jenis_kelamin" value="laki-laki">
                 <label for="laki_laki">Laki-laki</label>
             </div>
             <div class="pr">
-                <input type="radio" id="perempuan" name="jenis_kelamin">
+                <input type="radio" id="perempuan" name="jenis_kelamin" value="perempuan">
                 <label for="perempuan">Perempuan</label>
             </div>
         </div>
@@ -49,25 +49,26 @@
         <div class="rkk">
             <div class="rkq"><label>Jika anda perokok, rokok apa yang anda pernah coba?</label></div>
             <div>
-                <input type="checkbox" id="ggl" name="perokok" value="ggl">
+                <input type="checkbox" id="ggl" name="perokok" value="Gudang garam filter">
                 <label for="ggl">Gudang Garam Filter</label>
             </div>
             <div>
-                <input type="checkbox" id="ls" name="perokok" value="ls">
+                <input type="checkbox" id="ls" name="perokok" value="Lucky strike">
                 <label for="ls">Lucky Strike</label>
             </div>
             <div>
-                <input type="checkbox" id="mb" name="perokok" value="mb">
+                <input type="checkbox" id="mb" name="perokok" value="Marlboro">
                 <label for="mb">Marlboro</label>
             </div>
             <div>
-                <input type="checkbox" id="es" name="perokok" value="es">
+                <input type="checkbox" id="es" name="perokok" value="Esse">
                 <label for="es">Esse</label>
             </div>
         </div>
         <button type="submit">Submit</button>
         <button type="reset">Reset</button>
     </form>
+    <script src="script.js"></script>
 </body>
 
 </html>
