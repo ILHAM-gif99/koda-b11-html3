@@ -1,23 +1,24 @@
-const tbody = document.getElementById("tbody")
+const tbody = $("tbody")
 const getData = JSON.parse(window.localStorage.getItem("users")) || []
 console.log(getData)
 getData.forEach(element => {
-    const tr = document.createElement("tr")
-    const name = document.createElement("td")
-    name.textContent = element.name
+    const tr = $("<tr>")
+    const name = $("<td>")
+    name.text(element.name)
 
-    const age = document.createElement("td")
-    age.textContent = element.age
+    const age = $("<td>")
+    age.text(element.age)
 
-    const jk = document.createElement("td")
-    jk.textContent = element.jenis_kelamin
+    const jk = $("<td>")
+    jk.text(element.jenis_kelamin)
 
-    const rokok = document.createElement("td")
-    rokok.textContent = element.rokok
+    const rokok = $("<td>")
+    rokok.text(element.rokok)
 
-    const namaRokok = document.createElement("td")
-    namaRokok.textContent = element.perokok
+    const namaRokok = $("<td>")
+    namaRokok.text(element.perokok)
 
     tr.append(name, age, jk, rokok, namaRokok)
     tbody.append(tr)
+
 });

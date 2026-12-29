@@ -5,68 +5,71 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
-    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <script src="https://code.jquery.com/jquery-4.1.0.min.js"></script>
 </head>
 
-<body>
-    <form id="form">
-        <div class="utama">
-            <h1>Form Survey Perokok</h1>
-            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Asperiores fugit eligendi accusamus
-                voluptate
+<body class="bg-[#e6e6fa] px-10 py-6  flex flex-col justify-center items-center">
+    <form id="form" class="w-200 border-violet-600">
+        <div class="bg-white p-2.5 mb-2.5 rounded-2xl border-t-10 border-violet-600 p-5 h-fit-content">
+            <h1 class="text-3xl font-bold mb-4 font-sans">Form Survey Perokok</h1>
+            <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Amet atque ullam recusandae, mollitia beatae
+                modi quia, dicta illum reprehenderit sint, doloremque voluptates cupiditate qui. Quos culpa laudantium
+                voluptatum adipisci rem asperiores eaque molestiae voluptate, neque laborum a ipsum mollitia quae itaque
+                dolor tenetur, officiis repellendus, cumque in minima numquam. Sed.
             </p>
         </div>
-        <div class="name">
-            <div><label for="name">Siapa nama anda?</label></div>
-            <input type="text" id="name" name="name">
+        <div class="bg-white p-2.5 mb-2.5 rounded-2xl p-5">
+            <div class="text-base"><label for="name">Siapa nama anda?</label></div>
+            <input class="mt-5 border-b-1 border-solid border-gray-400 w-3xl" type="text" id="name" name="name">
         </div>
-        <div class="umur">
-            <div><label for="age">Berapa umur anda?</label></div>
-            <input type="number" id="age" name="age">
+        <div class="bg-white p-2.5 mb-2.5 rounded-2xl p-5">
+            <div class="text-base"><label for="age">Berapa umur anda?</label></div>
+            <input class="mt-5 border-b-1 border-solid border-gray-400 w-3xl" type="number" id="age" name="age">
         </div>
-        <div class="jenis_kelamin">
-            <div class="jk"><label>Apa jenis kelamin anda?</label></div>
-            <div class="lk">
+        <div class="bg-white p-2.5 mb-2.5 rounded-2xl p-5">
+            <div class="text-base"><label>Apa jenis kelamin anda?</label></div>
+            <div class="my-2">
                 <input type="radio" id="laki_laki" name="jenis_kelamin" value="laki-laki">
                 <label for="laki_laki">Laki-laki</label>
             </div>
-            <div class="pr">
+            <div class="my-2">
                 <input type="radio" id="perempuan" name="jenis_kelamin" value="perempuan">
                 <label for="perempuan">Perempuan</label>
             </div>
         </div>
-        <div class="rokok">
-            <div class="rk"><label>Apakah anda perokok?</label></div>
-            <div class="ya">
+        <div class="bg-white p-2.5 mb-2.5 rounded-2xl p-5">
+            <div class="text-base"><label>Apakah anda perokok?</label></div>
+            <div class="my-2">
                 <input type="radio" id="ya" name="rokok" value="ya">
                 <label for="ya">Ya</label>
             </div>
-            <div class="tidak">
+            <div class="my-2">
                 <input type="radio" id="tidak" name="rokok" value="tidak">
                 <label for="tidak">Tidak</label>
             </div>
         </div>
-        <div class="rkk">
-            <div class="rkq"><label>Jika anda perokok, rokok apa yang anda pernah coba?</label></div>
-            <div>
+        <div class="bg-white p-2.5 mb-2.5 rounded-2xl p-5">
+            <div class="text-base"><label>Jika anda perokok, rokok apa yang anda pernah coba?</label></div>
+            <div class="my-2">
                 <input type="checkbox" id="ggl" name="perokok" value="Gudang garam filter">
                 <label for="ggl">Gudang Garam Filter</label>
             </div>
-            <div>
+            <div class="my-2">
                 <input type="checkbox" id="ls" name="perokok" value="Lucky strike">
                 <label for="ls">Lucky Strike</label>
             </div>
-            <div>
+            <div class="my-2">
                 <input type="checkbox" id="mb" name="perokok" value="Marlboro">
                 <label for="mb">Marlboro</label>
             </div>
-            <div>
+            <div class="my-2">
                 <input type="checkbox" id="es" name="perokok" value="Esse">
                 <label for="es">Esse</label>
             </div>
         </div>
-        <button type="submit">Submit</button>
-        <button type="reset">Reset</button>
+        <button class="bg-violet-900 px-4 py-2 rounded-3xl text-white hover:bg-violet-400" type="submit">Submit</button>
+        <button class="bg-violet-900 px-4 py-2 rounded-3xl text-white hover:bg-violet-400" type="reset">Reset</button>
     </form>
     <script src="script.js"></script>
 </body>
